@@ -187,10 +187,6 @@
         JSON.stringify({ lat, lon, label })
       );
 
-      $("#prayer-info").textContent =
-        `Koordinat ${Number(lat).toFixed(4)}, ${Number(lon).toFixed(4)} · ` +
-        "metode Singapore (20). Cocokkan dengan jadwal resmi masjid/Kemenag setempat bila ada selisih.";
-
       $("#prayer-message").textContent =
         "Jadwal berhasil diperbarui.";
 
