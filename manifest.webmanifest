@@ -1,6 +1,6 @@
 {
-  "name": "Daily Routine",
-  "short_name": "Daily Routine",
+  "name": "Daily Checklist",
+  "short_name": "Daily Checklist",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
