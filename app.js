@@ -249,7 +249,7 @@
     for (const section of sections) {
       const heading = section.querySelector("h2");
 
-      if (heading && heading.textContent.trim() === "Reset checklist") {
+      if (heading && heading.textContent.trim() === "Reset Checklist") {
         resetButton = document.createElement("button");
         resetButton.id = "reset";
         resetButton.textContent = "Reset Checklist";
@@ -321,4 +321,3 @@
   }
 
 })();
-resetBtn.textContent = "Reset Today's Checklist";
