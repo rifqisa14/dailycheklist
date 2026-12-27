@@ -252,7 +252,7 @@
       if (heading && heading.textContent.trim() === "Reset checklist") {
         resetButton = document.createElement("button");
         resetButton.id = "reset";
-        resetButton.textContent = "Reset checklist hari ini";
+        resetButton.textContent = "Reset Checklist";
         section.append(resetButton);
         break;
       }
@@ -321,3 +321,4 @@
   }
 
 })();
+resetBtn.textContent = "Reset Today's Checklist";
